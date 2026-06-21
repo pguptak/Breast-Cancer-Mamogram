@@ -1,0 +1,57 @@
+# Model checkpoints (large binary files)
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.h5
+
+# Datasets and raw images (large folders)
+archive*/
+archive (1)/
+Dataset/
+FILES8/
+jpeg/
+
+# All experiment result folders
+Results/
+VIT_New*/
+VIT_JAN/
+VIT_PRIOR/
+TEST_RESULTS/
+VIT_PEFT*/
+
+# Large result/plot images
+*.png
+*.jpg
+*.jpeg
+*.dcm
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+
+# Office temp files
+~$*
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Virtual envs
+venv/
+env/
+.env
